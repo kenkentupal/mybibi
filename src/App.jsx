@@ -80,6 +80,7 @@ function App() {
         ref={audioRef}
         className="audio"
         src={giftMusic}
+        autoPlay
         loop
         preload="none"
         onPlay={() => {
