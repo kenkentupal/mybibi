@@ -17,6 +17,9 @@ export function WelcomeSection({ chapter }) {
         {chapter.title}
       </h1>
       <p className="chapter__subtitle">{chapter.subtitle}</p>
+      <p className="welcome__music-note">
+        Tap the music button at the top right ♫
+      </p>
     </section>
   );
 }
